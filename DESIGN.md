@@ -254,3 +254,9 @@ An Inset panel with a 12px radius and Hairline border, 32px padding (40px from `
 - **Living illustrations:** on hover or keyboard focus, each work illustration runs once in the signal colour with a 90–120ms stagger (pipeline connectors fill, judge bars grow and the best row lights, checkout steps fill). Transitions only, disabled under reduced motion.
 - **Optional assets:** `public/static/images/portrait.(webp|jpg|png)` shows a square portrait beside the intro; `public/static/images/logo.(svg|png)` shows a 24px mark before the name in the header. Both are picked up at build time (`src/lib/assets.ts`) and render nothing when absent.
 - **Company logos:** `OrgLogo` puts each employer's mark in a hairline tile (36px in Experience and case studies, 20px in the Earlier list and on the work cards). It reads `public/static/logos/<slug>.(svg|png|webp)`; the slugs are on each role in `experience.ts` and each case study in `work.ts`. If the file is missing, the tile shows the org's initial, so the layout stays the same either way.
+
+## Dark scheme and page grid (supersedes the light palette above)
+
+The site is now white on black. Tokens in `globals.css`: page #0a0a0a, inset #111111, ink #ededed, muted #a1a1a1, subtle #8a8a8a, hairline #222222 / strong #3a3a3a, focus blue #3291ff, signal #f97316 (fills) with #fb923c for text and a 12% wash for highlighted rows. The primary button is the inverse (light fill, dark text, #cfcfcf hover).
+
+- **Page grid:** `GridBackground` draws a fixed 48px grid behind the whole page at 4.5% white. A second copy at 20% white is masked to a 260px circle that follows the mouse (rAF-throttled CSS variables), so lines light up around the cursor and fade out when the pointer leaves. Touch and coarse pointers get the static grid only. Content sits above it in a `relative z-10` wrapper; opaque surfaces (cards, panels) cover the grid on purpose.

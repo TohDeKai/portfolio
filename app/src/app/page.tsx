@@ -4,6 +4,7 @@ import ClientWork from "./components/ClientWork";
 import Contact from "./components/Contact";
 import Experience from "./components/Experience";
 import Header from "./components/Header";
+import GridBackground from "./components/GridBackground";
 import Hero from "./components/Hero";
 
 export default function Home() {
@@ -16,15 +17,18 @@ export default function Home() {
         Skip to selected work
       </a>
       <div id="top" />
-      <Header />
-      <main>
-        <Hero />
-        <CaseStudies />
-        <Experience />
-        <ClientWork />
-        <About />
-      </main>
-      <Contact />
+      <GridBackground />
+      <div className="relative z-10">
+        <Header />
+        <main>
+          <Hero />
+          <CaseStudies />
+          <Experience />
+          <ClientWork />
+          <About />
+        </main>
+        <Contact />
+      </div>
     </>
   );
 }

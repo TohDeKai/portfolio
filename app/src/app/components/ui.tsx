@@ -5,7 +5,7 @@ import type { ReactNode } from "react";
 const BUTTON_BASE =
   "inline-flex h-10 items-center gap-2 rounded-lg px-4 text-sm font-medium transition-colors duration-150";
 
-export const BUTTON_PRIMARY = `${BUTTON_BASE} bg-fg text-page hover:bg-[#383838]`;
+export const BUTTON_PRIMARY = `${BUTTON_BASE} bg-fg text-page hover:bg-[var(--color-primary-hover)]`;
 export const BUTTON_SECONDARY = `${BUTTON_BASE} border border-border bg-page text-fg hover:border-border-strong hover:bg-inset`;
 
 export const TEXT_LINK =

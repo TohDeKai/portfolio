@@ -7,10 +7,6 @@ import OrgLogo from "./OrgLogo";
 import { BUTTON_PRIMARY, BUTTON_SECONDARY, Frame } from "./ui";
 import { ILLUSTRATIONS } from "./WorkIllustrations";
 
-// Faint engineering grid behind the intro, fading out towards the edges.
-const GRID_BACKGROUND =
-  "bg-[linear-gradient(to_right,var(--color-border)_1px,transparent_1px),linear-gradient(to_bottom,var(--color-border)_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:radial-gradient(ellipse_70%_80%_at_30%_40%,black,transparent)]";
-
 function Portrait({ src }: { src: string }) {
   return (
     <div className="relative hidden aspect-square w-64 shrink-0 overflow-hidden rounded-2xl border border-border bg-inset md:block lg:w-72">
@@ -23,7 +19,6 @@ export default function Hero() {
   return (
     <section id="intro" aria-label="Introduction">
       <Frame hasCrosshairs={false}>
-        <div aria-hidden="true" className={`pointer-events-none absolute inset-0 ${GRID_BACKGROUND}`} />
         <div className="relative flex items-end justify-between gap-12 px-6 pb-14 pt-16 sm:px-10 sm:pt-24">
           <div>
             <h1 className="text-5xl font-semibold tracking-[-0.04em] text-fg sm:text-7xl">
@@ -62,7 +57,7 @@ export default function Hero() {
                 <li key={study.id} className="border-b border-border last:border-b-0 md:border-b-0">
                   <a
                     href={`#${study.id}`}
-                    className="group flex h-full flex-col bg-page transition-colors duration-150 hover:bg-inset focus-visible:bg-inset"
+                    className="group flex h-full flex-col transition-colors duration-150 hover:bg-inset focus-visible:bg-inset"
                   >
                     <div aria-hidden="true" className="flex h-48 items-center justify-center px-6">
                       {Illustration && <Illustration />}

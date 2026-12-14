@@ -3,16 +3,26 @@
 @tailwind utilities;
 
 :root {
-  --color-page: #ffffff;
-  --color-inset: #fafafa;
-  --color-fg: #0a0a0a;
-  --color-fg-muted: #4d4d4d;
-  --color-fg-subtle: #737373;
-  --color-border: #eaeaea;
-  --color-border-strong: #d4d4d4;
-  --color-accent: #0068d6;
-  --color-signal: #ea580c; /* the one accent: highlights, live states */
-  --color-signal-ink: #c2410c; /* accent for text on white (AA) */
+  /* White on black. */
+  color-scheme: dark;
+  --color-page: #0a0a0a;
+  --color-page-glass: rgb(10 10 10 / 0.72); /* sticky header over the grid */
+  --color-inset: #111111;
+  --color-fg: #ededed;
+  --color-fg-muted: #a1a1a1;
+  --color-fg-subtle: #8a8a8a;
+  --color-border: #222222;
+  --color-border-strong: #3a3a3a;
+  --color-accent: #3291ff; /* focus ring only */
+  --color-signal: #f97316; /* the one accent: highlights, live states */
+  --color-signal-ink: #fb923c; /* accent for text on black (AA) */
+  --color-signal-wash: rgb(249 115 22 / 0.12);
+  --color-primary-hover: #cfcfcf;
+
+  /* Page grid */
+  --grid-size: 48px;
+  --grid-line: rgb(255 255 255 / 0.045);
+  --grid-line-lit: rgb(255 255 255 / 0.2);
 }
 
 @layer base {
@@ -29,8 +39,8 @@
   }
 
   ::selection {
-    background: #0a0a0a;
-    color: #ffffff;
+    background: var(--color-fg);
+    color: var(--color-page);
   }
 
   :focus-visible {

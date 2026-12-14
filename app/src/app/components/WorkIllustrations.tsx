@@ -65,7 +65,7 @@ export function JudgeIllustration() {
         <div
           key={row.name}
           className={`grid grid-cols-[1fr_4.5rem_3rem] items-center border-b border-border px-3 py-2 transition-colors duration-300 last:border-b-0 ${
-            row.isBest ? "group-hover:bg-[#fff4ed] group-focus-visible:bg-[#fff4ed]" : ""
+            row.isBest ? "group-hover:bg-[var(--color-signal-wash)] group-focus-visible:bg-[var(--color-signal-wash)]" : ""
           }`}
           style={stagger(index + 3, 120)}
         >

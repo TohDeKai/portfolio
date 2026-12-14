@@ -11,7 +11,7 @@ const NAV = [
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-20 border-b border-border bg-page/80 backdrop-blur-md">
+    <header className="sticky top-0 z-20 border-b border-border bg-[var(--color-page-glass)] backdrop-blur-md">
       <div className="mx-auto flex h-14 max-w-page items-center justify-between px-6 sm:px-10 md:border-x md:border-border">
         <a href="#top" className="flex items-center gap-2.5 text-sm font-semibold tracking-[-0.01em] text-fg">
           {LOGO_SRC && <Image src={LOGO_SRC} alt="" width={24} height={24} className="h-6 w-6" />}
