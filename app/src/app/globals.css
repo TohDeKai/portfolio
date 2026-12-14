@@ -3,26 +3,26 @@
 @tailwind utilities;
 
 :root {
-  /* White on black. */
+  /* Original palette: cream on warm black, red accent. */
   color-scheme: dark;
-  --color-page: #0a0a0a;
-  --color-page-glass: rgb(10 10 10 / 0.72); /* sticky header over the grid */
-  --color-inset: #111111;
-  --color-fg: #ededed;
-  --color-fg-muted: #a1a1a1;
-  --color-fg-subtle: #8a8a8a;
-  --color-border: #222222;
-  --color-border-strong: #3a3a3a;
-  --color-accent: #3291ff; /* focus ring only */
-  --color-signal: #f97316; /* the one accent: highlights, live states */
-  --color-signal-ink: #fb923c; /* accent for text on black (AA) */
-  --color-signal-wash: rgb(249 115 22 / 0.12);
-  --color-primary-hover: #cfcfcf;
+  --color-page: #030101;
+  --color-page-glass: rgb(3 1 1 / 0.72); /* sticky header over the grid */
+  --color-inset: #0f0b0a;
+  --color-fg: #fdf0d5;
+  --color-fg-muted: #a39b8a;
+  --color-fg-subtle: #8c8577;
+  --color-border: #2a2520;
+  --color-border-strong: #524e45;
+  --color-accent: #f16f78; /* focus ring only */
+  --color-signal: #e71321; /* the one accent: highlights, live states */
+  --color-signal-ink: #f16f78; /* accent for text on black (AA) */
+  --color-signal-wash: rgb(231 19 33 / 0.14);
+  --color-primary-hover: #e9dcc0;
 
-  /* Page grid */
+  /* Page grid: cream lines, warming to red under the cursor */
   --grid-size: 48px;
-  --grid-line: rgb(255 255 255 / 0.045);
-  --grid-line-lit: rgb(255 255 255 / 0.2);
+  --grid-line: rgb(253 240 213 / 0.045);
+  --grid-line-lit: rgb(241 111 120 / 0.32);
 }
 
 @layer base {

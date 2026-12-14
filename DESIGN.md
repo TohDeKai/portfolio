@@ -260,3 +260,7 @@ An Inset panel with a 12px radius and Hairline border, 32px padding (40px from `
 The site is now white on black. Tokens in `globals.css`: page #0a0a0a, inset #111111, ink #ededed, muted #a1a1a1, subtle #8a8a8a, hairline #222222 / strong #3a3a3a, focus blue #3291ff, signal #f97316 (fills) with #fb923c for text and a 12% wash for highlighted rows. The primary button is the inverse (light fill, dark text, #cfcfcf hover).
 
 - **Page grid:** `GridBackground` draws a fixed 48px grid behind the whole page at 4.5% white. A second copy at 20% white is masked to a 260px circle that follows the mouse (rAF-throttled CSS variables), so lines light up around the cursor and fade out when the pointer leaves. Touch and coarse pointers get the static grid only. Content sits above it in a `relative z-10` wrapper; opaque surfaces (cards, panels) cover the grid on purpose.
+
+## Original palette (supersedes the neutral dark values above)
+
+The dark scheme now uses the colours from the first version of the site: cream `#fdf0d5` on warm black `#030101`, muted text `#a39b8a`, borders `#2a2520` / `#524e45`, and the red `#e71321` as the single accent. Red text and links use `#f16f78` so they stay readable on black (7.2:1); the solid `#e71321` is only for fills. The grid lines are faint cream and turn a soft red around the cursor, the same idea as the red cursor glow on the original site.
