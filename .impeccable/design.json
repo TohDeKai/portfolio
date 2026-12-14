@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "title": "Design System: Toh De Kai",
+  "extensions": {
+    "colorMeta": {
+      "page": { "role": "neutral", "displayName": "Page", "canonical": "#ffffff", "cssVar": "--color-page", "tonalRamp": ["#262626", "#404040", "#525252", "#737373", "#a3a3a3", "#d4d4d4", "#f5f5f5", "#ffffff"] },
+      "inset": { "role": "neutral", "displayName": "Inset", "canonical": "#fafafa", "cssVar": "--color-inset", "tonalRamp": ["#262626", "#404040", "#525252", "#737373", "#a3a3a3", "#d4d4d4", "#f5f5f5", "#fafafa"] },
+      "ink": { "role": "primary", "displayName": "Ink", "canonical": "#0a0a0a", "cssVar": "--color-fg", "tonalRamp": ["#0a0a0a", "#262626", "#383838", "#4d4d4d", "#737373", "#a3a3a3", "#d4d4d4", "#f5f5f5"] },
+      "ink-hover": { "role": "primary", "displayName": "Ink Hover", "canonical": "#383838", "cssVar": null, "tonalRamp": ["#262626", "#383838", "#4d4d4d", "#737373", "#a3a3a3", "#d4d4d4", "#eaeaea", "#f5f5f5"] },
+      "ink-muted": { "role": "neutral", "displayName": "Ink Muted", "canonical": "#4d4d4d", "cssVar": "--color-fg-muted", "tonalRamp": ["#262626", "#383838", "#4d4d4d", "#737373", "#a3a3a3", "#d4d4d4", "#eaeaea", "#f5f5f5"] },
+      "ink-subtle": { "role": "neutral", "displayName": "Ink Subtle", "canonical": "#737373", "cssVar": "--color-fg-subtle", "tonalRamp": ["#262626", "#383838", "#4d4d4d", "#737373", "#a3a3a3", "#d4d4d4", "#eaeaea", "#f5f5f5"] },
+      "hairline": { "role": "neutral", "displayName": "Hairline", "canonical": "#eaeaea", "cssVar": "--color-border", "tonalRamp": ["#262626", "#383838", "#4d4d4d", "#737373", "#a3a3a3", "#d4d4d4", "#eaeaea", "#f5f5f5"] },
+      "hairline-strong": { "role": "neutral", "displayName": "Hairline Strong", "canonical": "#d4d4d4", "cssVar": "--color-border-strong", "tonalRamp": ["#262626", "#383838", "#4d4d4d", "#737373", "#a3a3a3", "#d4d4d4", "#eaeaea", "#f5f5f5"] },
+      "focus-blue": { "role": "tertiary", "displayName": "Focus Blue", "canonical": "#0068d6", "cssVar": "--color-accent", "tonalRamp": ["oklch(25% 0.08 255)", "oklch(35% 0.13 255)", "oklch(45% 0.17 255)", "oklch(53% 0.19 255)", "oklch(65% 0.15 255)", "oklch(77% 0.10 255)", "oklch(88% 0.05 255)", "oklch(95% 0.02 255)"] },
+      "status-live": { "role": "tertiary", "displayName": "Status Live", "canonical": "#16a34a", "cssVar": null, "tonalRamp": ["oklch(25% 0.06 150)", "oklch(35% 0.10 150)", "oklch(48% 0.14 150)", "oklch(63% 0.17 150)", "oklch(73% 0.15 150)", "oklch(82% 0.11 150)", "oklch(90% 0.06 150)", "oklch(96% 0.02 150)"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The name in the hero, once per page. text-5xl (3rem) on mobile, text-6xl (3.75rem) from sm." },
+      "headline": { "displayName": "Headline", "purpose": "Section titles and the contact headline. 1.5rem on mobile, 1.875rem from sm." },
+      "title": { "displayName": "Title", "purpose": "Case-study titles." },
+      "card-title": { "displayName": "Card Title", "purpose": "Work-card and client-card titles." },
+      "lead": { "displayName": "Lead", "purpose": "Hero pitch line, max 36rem. 1.125rem on mobile, 1.25rem from sm." },
+      "body": { "displayName": "Body", "purpose": "All running copy in Ink Muted, max 65ch." },
+      "label": { "displayName": "Label", "purpose": "Buttons, sub-heads, nav." },
+      "mono-data": { "displayName": "Mono Data", "purpose": "Dates, periods, tags, stack lines." },
+      "mono-micro": { "displayName": "Mono Micro", "purpose": "Illustration chips and pipeline strips only." }
+    },
+    "shadows": [
+      { "name": "lift", "value": "0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px -12px rgb(0 0 0 / 0.12)", "purpose": "Hovered work cards only. Nothing has a shadow at rest." }
+    ],
+    "focus": [
+      { "name": "focus-ring", "value": "outline: 2px solid #0068d6; outline-offset: 2px; border-radius: 6px", "purpose": "Global :focus-visible on every interactive element." }
+    ],
+    "motion": [
+      { "name": "duration-fast", "value": "150ms", "purpose": "All colour, border, shadow and small transform transitions." },
+      { "name": "card-arrow-nudge", "value": "translateX(0.125rem)", "purpose": "Work-card arrow on hover." },
+      { "name": "reduced-motion", "value": "transition-duration: 0ms; scroll-behavior: auto", "purpose": "Applied under prefers-reduced-motion: reduce." }
+    ],
+    "materials": [
+      { "name": "header-glass", "value": "background: rgb(255 255 255 / 0.8); backdrop-filter: blur(12px); border-bottom: 1px solid #eaeaea", "purpose": "Sticky 56px header only." },
+      { "name": "selection", "value": "background: #0a0a0a; color: #ffffff", "purpose": "Text selection." }
+    ],
+    "layout": {
+      "maxWidth": "67.5rem",
+      "proseWidth": "65ch",
+      "gutter": "24px",
+      "sectionPadding": "80px mobile, 96px from sm",
+      "headerHeight": "56px",
+      "scrollPaddingTop": "5rem"
+    },
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main action: View résumé, Email me.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">View résumé <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a>",
+      "css": ".ds-btn { display: inline-flex; height: 40px; align-items: center; gap: 8px; border-radius: 8px; padding: 0 16px; font-family: 'Geist Sans', system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 500; text-decoration: none; transition: background-color 150ms, border-color 150ms, color 150ms; } .ds-btn:focus-visible { outline: 2px solid #0068d6; outline-offset: 2px; } .ds-btn-primary { background: #0a0a0a; color: #ffffff; border: none; } .ds-btn-primary:hover { background: #383838; } .ds-btn-primary:active { background: #262626; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Second action next to a primary: Get in touch, LinkedIn, GitHub.",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#\">Get in touch</a>",
+      "css": ".ds-btn-secondary { display: inline-flex; height: 40px; align-items: center; gap: 8px; border-radius: 8px; padding: 0 16px; font-family: 'Geist Sans', system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 500; text-decoration: none; background: #ffffff; color: #0a0a0a; border: 1px solid #eaeaea; transition: background-color 150ms, border-color 150ms; } .ds-btn-secondary:hover { border-color: #d4d4d4; background: #fafafa; } .ds-btn-secondary:focus-visible { outline: 2px solid #0068d6; outline-offset: 2px; } .ds-btn-secondary:active { background: #f5f5f5; }"
+    },
+    {
+      "name": "Work Card",
+      "kind": "card",
+      "refersTo": "work-card",
+      "description": "Signature hero card linking to a case study; lifts on hover.",
+      "html": "<a class=\"ds-work-card\" href=\"#\"><div class=\"ds-work-media\"><span class=\"ds-chip\">context selector</span><span class=\"ds-conn\"></span><span class=\"ds-chip ds-chip-strong\">orchestrator</span></div><div class=\"ds-work-body\"><p class=\"ds-work-meta\"><span>SAP</span><span class=\"ds-mono\">2024 – now</span></p><h3 class=\"ds-work-title\">AI platform services</h3><span class=\"ds-work-more\">Read more <svg class=\"ds-arrow\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></span></div></a>",
+      "css": ".ds-work-card { display: flex; flex-direction: column; max-width: 340px; overflow: hidden; border-radius: 12px; border: 1px solid #eaeaea; background: #ffffff; text-decoration: none; font-family: 'Geist Sans', system-ui, sans-serif; transition: border-color 150ms, box-shadow 150ms; } .ds-work-card:hover { border-color: #d4d4d4; box-shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px -12px rgb(0 0 0 / 0.12); } .ds-work-card:focus-visible { outline: 2px solid #0068d6; outline-offset: 2px; } .ds-work-media { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 176px; background: #fafafa; border-bottom: 1px solid #eaeaea; } .ds-chip { border-radius: 6px; border: 1px solid #eaeaea; background: #ffffff; color: #4d4d4d; padding: 4px 10px; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11px; line-height: 1; } .ds-chip-strong { border-color: #0a0a0a; background: #0a0a0a; color: #ffffff; } .ds-conn { width: 1px; height: 12px; background: #d4d4d4; } .ds-work-body { display: flex; flex-direction: column; padding: 20px; } .ds-work-meta { display: flex; justify-content: space-between; margin: 0; font-size: 14px; color: #737373; } .ds-mono { font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; } .ds-work-title { margin: 8px 0 0; font-size: 16px; font-weight: 600; line-height: 1.375; letter-spacing: -0.01em; color: #0a0a0a; } .ds-work-more { display: flex; align-items: center; gap: 4px; padding-top: 16px; font-size: 14px; color: #4d4d4d; transition: color 150ms; } .ds-work-card:hover .ds-work-more { color: #0a0a0a; } .ds-arrow { transition: transform 150ms; } .ds-work-card:hover .ds-arrow { transform: translateX(2px); }"
+    },
+    {
+      "name": "Tag",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Mono tech tag under a case study.",
+      "html": "<ul class=\"ds-tags\"><li class=\"ds-tag\">Python</li><li class=\"ds-tag\">LLM evaluation</li></ul>",
+      "css": ".ds-tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; } .ds-tag { border-radius: 6px; border: 1px solid #eaeaea; padding: 2px 8px; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; line-height: 16px; color: #737373; }"
+    },
+    {
+      "name": "Status Badge",
+      "kind": "chip",
+      "refersTo": "status-badge",
+      "description": "Current or shipped marker on a case study.",
+      "html": "<span class=\"ds-badge\"><span class=\"ds-dot\"></span>Current</span>",
+      "css": ".ds-badge { display: inline-flex; align-items: center; gap: 6px; border-radius: 9999px; border: 1px solid #eaeaea; padding: 2px 10px; font-family: 'Geist Sans', system-ui, sans-serif; font-size: 12px; line-height: 16px; font-weight: 500; color: #4d4d4d; } .ds-dot { width: 6px; height: 6px; border-radius: 9999px; background: #16a34a; }"
+    },
+    {
+      "name": "Result Panel",
+      "kind": "card",
+      "refersTo": "inset-panel",
+      "description": "Recessed outcome block inside a case study.",
+      "html": "<div class=\"ds-panel\"><p class=\"ds-panel-label\">Result</p><p class=\"ds-panel-body\">Teams compare prompt and model variants on quality and cost before shipping.</p></div>",
+      "css": ".ds-panel { max-width: 520px; border-radius: 8px; border: 1px solid #eaeaea; background: #fafafa; padding: 12px 16px; font-family: 'Geist Sans', system-ui, sans-serif; } .ds-panel-label { margin: 0; font-size: 14px; font-weight: 500; color: #0a0a0a; } .ds-panel-body { margin: 4px 0 0; font-size: 16px; line-height: 1.625; color: #4d4d4d; }"
+    },
+    {
+      "name": "Header",
+      "kind": "nav",
+      "refersTo": null,
+      "description": "Sticky translucent header with name and section links.",
+      "html": "<header class=\"ds-header\"><a class=\"ds-brand\" href=\"#\">Toh De Kai</a><nav class=\"ds-nav\"><a href=\"#\">Work</a><a href=\"#\">Experience</a><a href=\"#\">Résumé</a></nav></header>",
+      "css": ".ds-header { display: flex; height: 56px; align-items: center; justify-content: space-between; padding: 0 24px; background: rgb(255 255 255 / 0.8); backdrop-filter: blur(12px); border-bottom: 1px solid #eaeaea; font-family: 'Geist Sans', system-ui, sans-serif; font-size: 14px; } .ds-brand { font-weight: 600; letter-spacing: -0.01em; color: #0a0a0a; text-decoration: none; } .ds-nav { display: flex; gap: 24px; } .ds-nav a { color: #737373; text-decoration: none; transition: color 150ms; } .ds-nav a:hover { color: #0a0a0a; } .ds-nav a:focus-visible, .ds-brand:focus-visible { outline: 2px solid #0068d6; outline-offset: 2px; border-radius: 6px; }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Inline prose link: ink with a grey underline that darkens on hover.",
+      "html": "<p class=\"ds-prose\">I write at <a class=\"ds-link\" href=\"#\">The Growing Engineer</a>.</p>",
+      "css": ".ds-prose { font-family: 'Geist Sans', system-ui, sans-serif; font-size: 16px; line-height: 1.625; color: #4d4d4d; } .ds-link { font-weight: 500; color: #0a0a0a; text-decoration: underline; text-decoration-color: #d4d4d4; text-decoration-thickness: 1px; text-underline-offset: 4px; transition: text-decoration-color 150ms; } .ds-link:hover { text-decoration-color: #0a0a0a; } .ds-link:focus-visible { outline: 2px solid #0068d6; outline-offset: 2px; border-radius: 6px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Product Page",
+    "overview": "The portfolio is built to the category standard at Linear and Vercel product-page quality. Nothing is themed. Quality comes from small things done exactly: a tight type ramp with negative tracking, hairline borders, generous but regular section rhythm, and one soft shadow that appears only on hover. The work leads. Name, one line and two buttons come first, then three work cards, then the case studies and the rest.\n\nThe system turns down costumes and metaphors on purpose. An earlier race-course world was rejected and fully removed. There are no motifs, gradients, glows, dark mode or decorative colour. Colour is greyscale with a single blue, and that blue is used for focus and nothing else. Depth comes from a white page over #fafafa insets and 1px lines, not from chrome.",
+    "keyCharacteristics": [
+      "White page, near-black ink, three grey text steps, two hairline steps.",
+      "Geist Sans for all text. Geist Mono only for dates, tags, stacks and schematic data.",
+      "Radii by role: 6px tags, 8px controls and panels, 12px cards, pill badges.",
+      "Near-flat: one soft shadow (`lift`), shown only on hovered work cards.",
+      "Motion is 150ms colour, border, shadow and small translate transitions, removed under reduced motion."
+    ],
+    "rules": [
+      { "name": "The One Blue Rule", "body": "Blue appears only as the focus ring. Links stay ink with a grey underline that darkens to ink on hover. If blue shows up anywhere else, it's drift.", "section": "colors" },
+      { "name": "The Hairline Rule", "body": "Every border, divider and section separator is 1px Hairline. On hover it steps up to Hairline Strong and goes no darker, except for the ink-filled strong chip.", "section": "colors" },
+      { "name": "The Mono Means Data Rule", "body": "Mono marks facts that are machine-like: dates, tags, stacks and schematics. Never use it for headings, labels or prose.", "section": "typography" },
+      { "name": "The Earned Shadow Rule", "body": "Nothing has a shadow at rest. A shadow means \"this card opens something\", so it belongs only to hover on a linked card.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep every colour on the ten tokens above; Tailwind maps them from CSS custom properties in `globals.css`.",
+      "Do use 1px Hairline (#eaeaea) for every border and step to Hairline Strong (#d4d4d4) on hover.",
+      "Do keep display and section headings at weight 600 with negative tracking (-0.04em display, -0.03em headline, -0.02em title, -0.01em card title).",
+      "Do use Geist Mono only for dates, tags, stacks and schematic data.",
+      "Do keep transitions at 150ms on colour, border, shadow and transform, with none under `prefers-reduced-motion`.",
+      "Do draw work illustrations in markup from tokens, as schematics with no numbers or claims."
+    ],
+    "donts": [
+      "Don't use Focus Blue (#0068d6) for links, fills, icons or emphasis; it is the focus ring only.",
+      "Don't add shadows at rest or anywhere except the hovered work card's `lift`.",
+      "Don't introduce themes, metaphors, motifs, gradients, glows or decorative colour; the race-course world was rejected for exactly this.",
+      "Don't add eyebrow or kicker labels above headings; sections open with their headline.",
+      "Don't use one radius everywhere; follow the role mapping of 6px / 8px / 12px / pill.",
+      "Don't go below Ink Subtle (#737373) for text on white; lighter greys fail contrast."
+    ]
+  }
+}
