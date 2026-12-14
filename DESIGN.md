@@ -263,4 +263,4 @@ The site is now white on black. Tokens in `globals.css`: page #0a0a0a, inset #11
 
 ## Original palette (supersedes the neutral dark values above)
 
-The dark scheme now uses the colours from the first version of the site: cream `#fdf0d5` on warm black `#030101`, muted text `#a39b8a`, borders `#2a2520` / `#524e45`, and the red `#e71321` as the single accent. Red text and links use `#f16f78` so they stay readable on black (7.2:1); the solid `#e71321` is only for fills. The grid lines are faint cream and turn a soft red around the cursor, the same idea as the red cursor glow on the original site.
+The dark scheme uses the base colours from the first version of the site: cream `#fdf0d5` on warm black `#030101`, muted text `#a39b8a`, borders `#2a2520` / `#524e45`. The single accent is orange `#f97316`; orange text and links use `#fb923c` so they stay readable on black. The grid lines are faint cream and turn a soft orange around the cursor.
