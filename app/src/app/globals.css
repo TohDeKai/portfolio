@@ -65,3 +65,27 @@
     }
   }
 }
+
+/* Dee blinks twice after load, and again when the header link is hovered or focused. */
+@media (prefers-reduced-motion: no-preference) {
+  .dee-eyes {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: dee-blink 2.4s ease-in-out 1s 2;
+  }
+
+  .dee-link:hover .dee-eyes,
+  .dee-link:focus-visible .dee-eyes {
+    animation: dee-blink-again 2.4s ease-in-out infinite;
+  }
+}
+
+@keyframes dee-blink {
+  0%, 90%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.1); }
+}
+
+@keyframes dee-blink-again {
+  0%, 10%, 100% { transform: scaleY(1); }
+  5% { transform: scaleY(0.1); }
+}

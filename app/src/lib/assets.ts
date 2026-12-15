@@ -3,7 +3,7 @@ import path from "node:path";
 
 /**
  * Returns the public URL of the first optional asset that exists in /public,
- * or null. Lets the page pick up a portrait or logo as soon as the file is
+ * or null. Lets the page pick up a portrait or company logo as soon as the file is
  * dropped in, without code changes. Runs at build time only.
  */
 export function findPublicAsset(candidates: string[]): string | null {
@@ -17,8 +17,6 @@ export const PORTRAIT_SRC = findPublicAsset([
   "/static/images/portrait.jpg",
   "/static/images/portrait.png",
 ]);
-
-export const LOGO_SRC = findPublicAsset(["/static/images/logo.svg", "/static/images/logo.png"]);
 
 /** Company logo for a slug, e.g. "sap" -> /static/logos/sap.svg, or null. */
 export function findLogo(slug: string): string | null {

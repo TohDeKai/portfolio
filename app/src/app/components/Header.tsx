@@ -1,6 +1,5 @@
-import Image from "next/image";
 import { LINKS } from "@/content/profile";
-import { LOGO_SRC } from "@/lib/assets";
+import Dee from "./Dee";
 
 const NAV = [
   { label: "Work", href: "#work" },
@@ -13,8 +12,8 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-20 border-b border-border bg-[var(--color-page-glass)] backdrop-blur-md">
       <div className="mx-auto flex h-14 max-w-page items-center justify-between px-6 sm:px-10 md:border-x md:border-border">
-        <a href="#top" className="flex items-center gap-2.5 text-sm font-semibold tracking-[-0.01em] text-fg">
-          {LOGO_SRC && <Image src={LOGO_SRC} alt="" width={24} height={24} className="h-6 w-6" />}
+        <a href="#top" className="dee-link flex items-center gap-2 text-sm font-semibold tracking-[-0.01em] text-fg">
+          <Dee className="h-7 w-7" />
           Toh De Kai
         </a>
         <nav aria-label="Sections" className="flex items-center gap-6 text-sm">
