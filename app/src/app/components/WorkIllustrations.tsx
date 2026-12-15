@@ -54,7 +54,7 @@ export function TabularIllustration() {
                   className="text-fg-subtle transition-opacity duration-300 group-hover:opacity-0 group-focus-visible:opacity-0"
                   style={stagger(index, 180)}
                 >
-                  ?
+                  [PREDICT]
                 </span>
                 <span
                   className="absolute left-0 top-0 text-signal-ink opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"
@@ -90,13 +90,17 @@ export function JudgeIllustration() {
         <div
           key={row.name}
           className={`grid grid-cols-[1fr_4.5rem_3rem] items-center border-b border-border px-3 py-2 transition-colors duration-300 last:border-b-0 ${
-            row.isBest ? "group-hover:bg-[var(--color-signal-wash)] group-focus-visible:bg-[var(--color-signal-wash)]" : ""
+            row.isBest
+              ? "group-hover:bg-[var(--color-signal-wash)] group-focus-visible:bg-[var(--color-signal-wash)]"
+              : ""
           }`}
           style={stagger(index + 3, 120)}
         >
           <span
             className={`text-fg-muted transition-colors duration-300 ${
-              row.isBest ? "group-hover:text-signal-ink group-focus-visible:text-signal-ink" : ""
+              row.isBest
+                ? "group-hover:text-signal-ink group-focus-visible:text-signal-ink"
+                : ""
             }`}
             style={stagger(index + 3, 120)}
           >
@@ -105,7 +109,9 @@ export function JudgeIllustration() {
           <span className="h-1.5 w-16 overflow-hidden rounded-full bg-inset">
             <span
               className={`block h-full origin-left rounded-full transition-transform duration-500 ease-out [transform:scaleX(calc(var(--s)*0.35))] group-hover:[transform:scaleX(var(--s))] group-focus-visible:[transform:scaleX(var(--s))] ${
-                row.isBest ? "bg-fg group-hover:bg-signal group-focus-visible:bg-signal" : "bg-fg"
+                row.isBest
+                  ? "bg-fg group-hover:bg-signal group-focus-visible:bg-signal"
+                  : "bg-fg"
               }`}
               style={{ ["--s" as string]: row.score, ...stagger(index, 120) }}
             />

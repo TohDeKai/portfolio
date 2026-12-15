@@ -14,7 +14,7 @@ export const PROFILE = {
 export const LINKS = {
   resume: "/docs/Toh De Kai - Resume.pdf",
   // Swap for a dedicated contact address if you'd rather not publish this one.
-  email: "mailto:tohdekai2000@gmail.com",
+  email: "mailto:tohdekai@outlook.com",
   linkedin: "https://www.linkedin.com/in/tohdekai/",
   github: "https://github.com/TohDeKai",
   blog: "https://substack.com/@dekaitoh",
