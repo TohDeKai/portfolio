@@ -25,10 +25,13 @@ export const CASE_STUDIES: CaseStudy[] = [
     org: "SAP",
     logo: "sap",
     period: "Jul 2026 – now",
-    title: "Services between enterprise data and the models",
+    title: "Playground, a demo platform for SAP’s foundation models",
     context:
-      "SAP’s AI platform needs to pick the right slice of a customer’s tabular data and route it to the right model, reliably, at enterprise scale.",
+      "A foundation model is hard to judge from a description. Playground is the platform SAP uses to show what its foundation models can do.",
+    // TODO(placeholder): name the parts of Playground you own (features, demos,
+    // frontend or backend), who uses it, and link it via href if it is public.
     built: [
+      "Development on Playground, the demo platform for SAP’s foundation models.",
       "Backend services for the Tabular Orchestrator and Tabular Context Selector.",
       "API integrations with SAP AI Core model-serving infrastructure.",
       "Reliability fixes through configuration and CI/CD changes.",
@@ -36,7 +39,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     // TODO(placeholder): add a result once you can share one publicly
     // (latency, error rate, deploy frequency, number of teams served).
     status: "current",
-    tags: ["Python", "AI Core", "Model serving", "CI/CD"],
+    tags: ["Foundation models", "Python", "AI Core", "Model serving", "CI/CD"],
   },
   {
     id: "llm-judge",

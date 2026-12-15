@@ -33,15 +33,13 @@ function Connector({ index }: { index: number }) {
 export function PlatformIllustration() {
   return (
     <div className="flex flex-col items-center">
-      <Chip index={0}>tabular data</Chip>
+      <Chip index={0}>your input</Chip>
       <Connector index={1} />
-      <Chip index={2}>context selector</Chip>
+      <Chip index={2} isCore>Playground</Chip>
       <Connector index={3} />
-      <Chip index={4} isCore>
-        orchestrator
-      </Chip>
+      <Chip index={4}>foundation model</Chip>
       <Connector index={5} />
-      <Chip index={6}>AI Core model serving</Chip>
+      <Chip index={6}>result</Chip>
     </div>
   );
 }

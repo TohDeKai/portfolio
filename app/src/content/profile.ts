@@ -8,7 +8,7 @@ export const PROFILE = {
   pitch:
     "I build AI systems and the product around them, then get them in front of the people who use them.",
   summary:
-    "Machine learning engineer on SAP’s AI platform. Before that: Shopee Checkout, GovTech, and a few years in design and user research.",
+    "Machine learning engineer at SAP, working on Playground, the demo platform for its foundation models. Before that: Shopee Checkout, GovTech, and a few years in design and user research.",
 } as const;
 
 export const LINKS = {
@@ -25,5 +25,5 @@ export const LINKS = {
 export const SITE = {
   title: "Toh De Kai · Machine Learning Engineer",
   description:
-    "Machine learning engineer at SAP building AI platform services. Previously Shopee Checkout and an LLM-as-a-Judge evaluation platform. Based in Singapore.",
+    "Machine learning engineer at SAP working on Playground, a demo platform for foundation models. Previously Shopee Checkout and an LLM-as-a-Judge evaluation platform. Based in Singapore.",
 } as const;

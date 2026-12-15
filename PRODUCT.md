@@ -18,7 +18,7 @@ A personal portfolio for Toh De Kai, Associate Machine Learning Engineer at SAP 
 
 ## Positioning
 
-An engineer who started in UX research, design and project management before production engineering: scopes problems with non-technical people, then builds and ships the system end to end. Evidence: backend for SAP's AI platform (Tabular Orchestrator, Tabular Context Selector, AI Core model-serving integrations), an internal LLM-as-a-Judge eval platform at Shopee, production checkout engineering at Shopee (~350K daily page views), GovTech systems used by multiple agencies, and freelance automation projects delivered to paying clients.
+An engineer who started in UX research, design and project management before production engineering: scopes problems with non-technical people, then builds and ships the system end to end. Evidence: Playground, the demo platform for SAP's foundation models; backend for SAP's AI platform (Tabular Orchestrator, Tabular Context Selector, AI Core model-serving integrations), an internal LLM-as-a-Judge eval platform at Shopee, production checkout engineering at Shopee (~350K daily page views), GovTech systems used by multiple agencies, and freelance automation projects delivered to paying clients.
 
 ## Operating Context
 
