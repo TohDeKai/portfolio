@@ -3,7 +3,7 @@
 // Each one sits inside a `group` and comes alive on hover or keyboard focus:
 // the system "runs" once, staggered, in the signal colour.
 
-function stagger(index: number, stepMs = 90): React.CSSProperties {
+export function stagger(index: number, stepMs = 90): React.CSSProperties {
   return { transitionDelay: `${index * stepMs}ms` };
 }
 

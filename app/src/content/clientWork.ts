@@ -2,6 +2,8 @@
 // `pipeline` is the project's data flow, shown as a one-line strip.
 
 export type ClientProject = {
+  /** Key of the card illustration in ClientIllustrations.tsx. */
+  id: string;
   title: string;
   kind: "Client" | "Personal";
   problem: string;
@@ -13,6 +15,7 @@ export type ClientProject = {
 
 export const CLIENT_PROJECTS: ClientProject[] = [
   {
+    id: "report-digest",
     title: "Report digest bot",
     kind: "Client",
     problem:
@@ -24,6 +27,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     // TODO(placeholder): link the rebuilt LLM version with evals once it exists.
   },
   {
+    id: "price-tracker",
     title: "Asset price tracker",
     kind: "Client",
     problem: "The client needed asset prices collected automatically and kept in a Google Sheet.",
@@ -33,6 +37,7 @@ export const CLIENT_PROJECTS: ClientProject[] = [
     stack: ["Python", "Scrapy", "AWS Lambda"],
   },
   {
+    id: "hdb-resale",
     title: "HDB resale explorer",
     kind: "Personal",
     problem: "Comparing public-housing resale prices meant wading through raw transaction data.",
