@@ -1,21 +1,27 @@
+import { LuFileText, LuLinkedin } from "react-icons/lu";
 import { EARLIER_BEFORE_YEAR, ROLES, type Role } from "@/content/experience";
 import OrgLogo from "./OrgLogo";
 import { Section } from "./ui";
 
-function ReferenceLink({ role }: { role: Role }) {
+/** Pill link to a written reference: a PDF on this site, or LinkedIn. */
+function ReferenceLink({ role, className = "" }: { role: Role; className?: string }) {
   if (!role.reference) return null;
+  const { label, href } = role.reference;
+  const Icon = href.endsWith(".pdf") ? LuFileText : LuLinkedin;
   return (
-    <>
-      {" "}
-      <a
-        href={role.reference.href}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="whitespace-nowrap text-fg underline decoration-border-strong underline-offset-4 hover:decoration-fg"
-      >
-        {role.reference.label}
-      </a>
-    </>
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`${label} from ${role.org}`}
+      className={`group/ref inline-flex h-7 w-fit items-center gap-1.5 whitespace-nowrap rounded-full border border-border bg-inset px-2.5 text-xs font-medium text-fg-muted transition-colors duration-150 hover:border-border-strong hover:text-fg ${className}`}
+    >
+      <Icon
+        aria-hidden="true"
+        className="h-3.5 w-3.5 text-fg-subtle transition-colors duration-150 group-hover/ref:text-signal-ink"
+      />
+      {label}
+    </a>
   );
 }
 
@@ -52,10 +58,10 @@ export default function Experience() {
                 <p className="text-sm text-fg-subtle">{role.role}</p>
               </div>
             </div>
-            <p className="mt-1 text-base leading-relaxed text-fg-muted md:mt-0">
-              {role.line}
-              <ReferenceLink role={role} />
-            </p>
+            <div className="mt-1 md:mt-0">
+              <p className="text-base leading-relaxed text-fg-muted">{role.line}</p>
+              <ReferenceLink role={role} className="mt-3" />
+            </div>
           </li>
         ))}
       </ol>
@@ -65,7 +71,7 @@ export default function Experience() {
         {earlierRoles.map((role) => (
           <li
             key={role.org}
-            className="grid gap-1 py-3 md:grid-cols-[11rem_1fr] md:gap-8"
+            className="grid gap-1 py-3 md:grid-cols-[11rem_1fr_8.5rem] md:gap-8"
           >
             <p className="font-mono text-xs leading-6 text-fg-subtle">
               {role.period}
@@ -76,8 +82,8 @@ export default function Experience() {
               </span>
               <span className="font-medium text-fg">{role.org}</span>,{" "}
               {role.role}. {role.line}
-              <ReferenceLink role={role} />
             </p>
+            <ReferenceLink role={role} className="mt-2 md:-my-0.5 md:justify-self-end" />
           </li>
         ))}
       </ul>
