@@ -7,39 +7,66 @@ function stagger(index: number, stepMs = 90): React.CSSProperties {
   return { transitionDelay: `${index * stepMs}ms` };
 }
 
-function Chip({ children, index, isCore }: { children: string; index: number; isCore?: boolean }) {
-  const base = "rounded-md border px-2.5 py-1 font-mono text-[11px] leading-none transition-colors duration-300";
-  const tone = isCore
-    ? "border-fg bg-fg text-page group-hover:border-signal group-hover:bg-signal group-focus-visible:border-signal group-focus-visible:bg-signal"
-    : "border-border bg-page text-fg-muted group-hover:border-fg-subtle group-hover:text-fg group-focus-visible:border-fg-subtle";
-  return (
-    <span className={`${base} ${tone}`} style={stagger(index)}>
-      {children}
-    </span>
-  );
-}
+const TASKS = ["predict", "forecast", "decision"];
 
-function Connector({ index }: { index: number }) {
-  return (
-    <span aria-hidden="true" className="relative h-3 w-px bg-border-strong">
-      <span
-        className="absolute inset-0 origin-top scale-y-0 bg-signal transition-transform duration-200 group-hover:scale-y-100 group-focus-visible:scale-y-100"
-        style={stagger(index)}
-      />
-    </span>
-  );
-}
+// Made-up rows: known answers give context, "?" cells get filled in.
+const TABLE_ROWS = [
+  { customer: "C-01", spend: "320", churn: "no", isKnown: true },
+  { customer: "C-02", spend: "45", churn: "yes" },
+  { customer: "C-03", spend: "210", churn: "no" },
+];
 
-export function PlatformIllustration() {
+export function TabularIllustration() {
   return (
-    <div className="flex flex-col items-center">
-      <Chip index={0}>your input</Chip>
-      <Connector index={1} />
-      <Chip index={2} isCore>Playground</Chip>
-      <Connector index={3} />
-      <Chip index={4}>foundation model</Chip>
-      <Connector index={5} />
-      <Chip index={6}>result</Chip>
+    <div className="flex w-full max-w-[15rem] flex-col gap-2.5 font-mono text-[11px]">
+      <div className="flex gap-1.5">
+        {TASKS.map((task, index) => (
+          <span
+            key={task}
+            className={`rounded-md border px-2 py-1 leading-none transition-colors duration-300 ${
+              index === 0
+                ? "border-fg bg-fg text-page group-hover:border-signal group-hover:bg-signal group-focus-visible:border-signal group-focus-visible:bg-signal"
+                : "border-border bg-page text-fg-muted"
+            }`}
+          >
+            {task}
+          </span>
+        ))}
+      </div>
+      <div className="overflow-hidden rounded-lg border border-border bg-page">
+        <div className="grid grid-cols-3 border-b border-border px-3 py-1.5 text-fg-subtle">
+          <span>customer</span>
+          <span>spend</span>
+          <span>churn</span>
+        </div>
+        {TABLE_ROWS.map((row, index) => (
+          <div
+            key={row.customer}
+            className="grid grid-cols-3 border-b border-border px-3 py-1.5 text-fg-muted last:border-b-0"
+          >
+            <span>{row.customer}</span>
+            <span>{row.spend}</span>
+            {row.isKnown ? (
+              <span>{row.churn}</span>
+            ) : (
+              <span className="relative">
+                <span
+                  className="text-fg-subtle transition-opacity duration-300 group-hover:opacity-0 group-focus-visible:opacity-0"
+                  style={stagger(index, 180)}
+                >
+                  ?
+                </span>
+                <span
+                  className="absolute left-0 top-0 text-signal-ink opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"
+                  style={stagger(index, 180)}
+                >
+                  {row.churn}
+                </span>
+              </span>
+            )}
+          </div>
+        ))}
+      </div>
     </div>
   );
 }
@@ -136,7 +163,7 @@ export function CheckoutIllustration() {
 }
 
 export const ILLUSTRATIONS: Record<string, () => JSX.Element> = {
-  "sap-ai-platform": PlatformIllustration,
+  "sap-playground": TabularIllustration,
   "llm-judge": JudgeIllustration,
   checkout: CheckoutIllustration,
 };

@@ -14,11 +14,11 @@ Secondary: prospective freelance clients (small and mid-sized businesses) lookin
 
 ## Product Purpose
 
-A personal portfolio for Toh De Kai, Associate Machine Learning Engineer at SAP (AI platform backend, since Jul 2026), previously Software Engineer at Shopee (Checkout web, Jul 2025 - Jul 2026), moving towards FDE / Applied AI roles. Success: a hiring manager leaves understanding that De Kai combines production engineering, customer-facing product work, and shipped automation/AI projects, and clicks through to the résumé, a case study, or contact.
+A personal portfolio for Toh De Kai, Associate Machine Learning Engineer at SAP (RPT Playground, since Jul 2026), previously Software Engineer at Shopee (Checkout web, Jul 2025 - Jul 2026), moving towards FDE / Applied AI roles. Success: a hiring manager leaves understanding that De Kai combines production engineering, customer-facing product work, and shipped automation/AI projects, and clicks through to the résumé, a case study, or contact.
 
 ## Positioning
 
-An engineer who started in UX research, design and project management before production engineering: scopes problems with non-technical people, then builds and ships the system end to end. Evidence: Playground, the demo platform for SAP's foundation models; backend for SAP's AI platform (Tabular Orchestrator, Tabular Context Selector, AI Core model-serving integrations), an internal LLM-as-a-Judge eval platform at Shopee, production checkout engineering at Shopee (~350K daily page views), GovTech systems used by multiple agencies, and freelance automation projects delivered to paying clients.
+An engineer who started in UX research, design and project management before production engineering: scopes problems with non-technical people, then builds and ships the system end to end. Evidence: SAP RPT Playground (https://rpt.cloud.sap), the demo platform for SAP's tabular foundation models, an internal LLM-as-a-Judge eval platform at Shopee, production checkout engineering at Shopee (~350K daily page views), GovTech systems used by multiple agencies, and freelance automation projects delivered to paying clients.
 
 ## Operating Context
 

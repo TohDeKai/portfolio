@@ -26,7 +26,7 @@ export const ROLES: Role[] = [
     role: "Associate Machine Learning Engineer",
     period: "Jul 2026 – now",
     year: 2026,
-    line: "Developer on Playground, the demo platform for SAP’s foundation models, plus backend services and model-serving integrations.",
+    line: "Developer on SAP RPT Playground, the demo platform for SAP’s tabular foundation models.",
     href: "https://www.sap.com",
     current: true,
   },

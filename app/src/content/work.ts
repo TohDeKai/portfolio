@@ -17,29 +17,27 @@ export type CaseStudy = {
   tags: string[];
   /** Optional link to a longer write-up, demo or repo. */
   href?: string;
+  linkLabel?: string;
 };
 
 export const CASE_STUDIES: CaseStudy[] = [
   {
-    id: "sap-ai-platform",
+    id: "sap-playground",
     org: "SAP",
     logo: "sap",
     period: "Jul 2026 – now",
-    title: "Playground, a demo platform for SAP’s foundation models",
+    title: "SAP RPT Playground, a demo platform for tabular foundation models",
     context:
-      "A foundation model is hard to judge from a description. Playground is the platform SAP uses to show what its foundation models can do.",
-    // TODO(placeholder): name the parts of Playground you own (features, demos,
-    // frontend or backend), who uses it, and link it via href if it is public.
+      "SAP-RPT models make predictions from tabular data using in-context learning, with no retraining. Playground is where people can see that for themselves.",
+    // TODO(placeholder): name the parts of Playground you own (features,
+    // frontend or backend) and add a public number if there is one.
     built: [
-      "Development on Playground, the demo platform for SAP’s foundation models.",
-      "Backend services for the Tabular Orchestrator and Tabular Context Selector.",
-      "API integrations with SAP AI Core model-serving infrastructure.",
-      "Reliability fixes through configuration and CI/CD changes.",
+      "Development work on Playground, where people try the models on their own CSV files or SAP’s example datasets.",
     ],
-    // TODO(placeholder): add a result once you can share one publicly
-    // (latency, error rate, deploy frequency, number of teams served).
     status: "current",
-    tags: ["Foundation models", "Python", "AI Core", "Model serving", "CI/CD"],
+    tags: ["Foundation models", "Tabular data", "In-context learning"],
+    href: "https://rpt.cloud.sap/",
+    linkLabel: "Try Playground",
   },
   {
     id: "llm-judge",

@@ -1,4 +1,5 @@
 import { CASE_STUDIES, type CaseStudy } from "@/content/work";
+import { LuArrowUpRight } from "react-icons/lu";
 import OrgLogo from "./OrgLogo";
 import { Section } from "./ui";
 import { ILLUSTRATIONS } from "./WorkIllustrations";
@@ -74,6 +75,18 @@ function CaseStudyEntry({ study }: { study: CaseStudy }) {
             </li>
           ))}
         </ul>
+
+        {study.href && (
+          <a
+            href={study.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-fg underline decoration-border-strong underline-offset-4 transition-colors hover:text-signal-ink"
+          >
+            {study.linkLabel ?? "Read more"}
+            <LuArrowUpRight aria-hidden="true" />
+          </a>
+        )}
       </div>
     </article>
   );
@@ -84,7 +97,7 @@ export default function CaseStudies() {
     <Section
       id="work"
       title="Selected work"
-      description="AI platform services, evaluation tooling for LLM features, and a checkout real customers pay through."
+      description="A demo platform for foundation models, evaluation tooling for LLM features, and a checkout real customers pay through."
     >
       {CASE_STUDIES.map((study) => (
         <CaseStudyEntry key={study.id} study={study} />
