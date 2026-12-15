@@ -2,40 +2,90 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  /* Original palette: cream on warm black, orange accent. */
+  color-scheme: dark;
+  --color-page: #030101;
+  --color-page-glass: rgb(3 1 1 / 0.72); /* sticky header over the grid */
+  --color-inset: #0f0b0a;
+  --color-fg: #fdf0d5;
+  --color-fg-muted: #a39b8a;
+  --color-fg-subtle: #8c8577;
+  --color-border: #2a2520;
+  --color-border-strong: #524e45;
+  --color-accent: #fb923c; /* focus ring only */
+  --color-signal: #f97316; /* the one accent: highlights, live states */
+  --color-signal-ink: #fb923c; /* accent for text on black (AA) */
+  --color-signal-wash: rgb(249 115 22 / 0.12);
+  --color-primary-hover: #e9dcc0;
+
+  /* Page grid: cream lines, warming to orange under the cursor */
+  --grid-size: 48px;
+  --grid-line: rgb(253 240 213 / 0.045);
+  --grid-line-lit: rgb(251 146 60 / 0.3);
+}
+
 @layer base {
   html {
-    @apply scroll-smooth;
+    background: var(--color-page);
+    color: var(--color-fg);
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply font-sans antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--color-fg);
+    color: var(--color-page);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  a {
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 1px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0ms !important;
+    }
   }
 }
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
-}
+/* Dee blinks twice after load, and again when the header link is hovered or focused. */
+@media (prefers-reduced-motion: no-preference) {
+  .dee-eyes {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: dee-blink 2.4s ease-in-out 1s 2;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
+  .dee-link:hover .dee-eyes,
+  .dee-link:focus-visible .dee-eyes {
+    animation: dee-blink-again 2.4s ease-in-out infinite;
   }
 }
 
-body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
+@keyframes dee-blink {
+  0%, 90%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.1); }
 }
 
-.custom-cursor {
-  position: fixed;
-  box-shadow: 0 0 400px 100px rgba(231, 19, 33, 0.314);
-  pointer-events: none;
-  animation: glow 1.5s infinite ease-in-out;
-  z-index: 1; /* Ensure it stays above other content */
+@keyframes dee-blink-again {
+  0%, 10%, 100% { transform: scaleY(1); }
+  5% { transform: scaleY(0.1); }
 }

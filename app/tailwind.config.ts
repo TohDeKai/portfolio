@@ -1,29 +1,38 @@
 import type { Config } from "tailwindcss";
 
+// Neutral, Linear/Vercel-grade palette. Values live once in globals.css.
 const config: Config = {
-  content: [
-    "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
-    "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
-    "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
-  ],
+  content: ["./src/**/*.{js,ts,jsx,tsx,mdx}"],
   theme: {
     extend: {
       colors: {
-        bg: "#030101",
-        secondary: {
-          DEFAULT: "#152028",
-          light: "#3E5D70",
+        page: "var(--color-page)",
+        inset: "var(--color-inset)",
+        fg: {
+          DEFAULT: "var(--color-fg)",
+          muted: "var(--color-fg-muted)",
+          subtle: "var(--color-fg-subtle)",
         },
-        primary: {
-          DEFAULT: "#E71321",
-          light: "#F16F78",
+        border: {
+          DEFAULT: "var(--color-border)",
+          strong: "var(--color-border-strong)",
         },
-        text: {
-          DEFAULT: "#fdf0d5",
-          faint: "#524e45",
-          secondary: "#A39B8A",
-          black: "#000000",
+        accent: "var(--color-accent)",
+        signal: {
+          DEFAULT: "var(--color-signal)",
+          ink: "var(--color-signal-ink)",
         },
+      },
+      fontFamily: {
+        sans: ["var(--font-geist-sans)", "system-ui", "sans-serif"],
+        mono: ["var(--font-geist-mono)", "ui-monospace", "monospace"],
+      },
+      maxWidth: {
+        page: "67.5rem",
+        prose: "65ch",
+      },
+      boxShadow: {
+        lift: "0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px -12px rgb(0 0 0 / 0.12)",
       },
     },
   },
