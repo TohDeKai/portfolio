@@ -19,6 +19,10 @@
   --color-signal-wash: rgb(249 115 22 / 0.12);
   --color-primary-hover: #e9dcc0;
 
+  /* Hero portrait (Portrait.tsx) */
+  --portrait-hair: #3d362f; /* reads as black hair, still visible on the page */
+  --portrait-hoodie: #fbc99a;
+
   /* Page grid: cream lines, warming to orange under the cursor */
   --grid-size: 48px;
   --grid-line: rgb(253 240 213 / 0.045);

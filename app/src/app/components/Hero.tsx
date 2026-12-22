@@ -1,25 +1,16 @@
-import Image from "next/image";
 import { LuArrowRight, LuArrowUpRight } from "react-icons/lu";
 import { LINKS, PROFILE } from "@/content/profile";
 import { CASE_STUDIES } from "@/content/work";
-import { PORTRAIT_SRC } from "@/lib/assets";
 import OrgLogo from "./OrgLogo";
+import Portrait from "./Portrait";
 import { BUTTON_PRIMARY, BUTTON_SECONDARY, Frame } from "./ui";
 import { ILLUSTRATIONS } from "./WorkIllustrations";
-
-function Portrait({ src }: { src: string }) {
-  return (
-    <div className="relative hidden aspect-square w-64 shrink-0 overflow-hidden rounded-2xl border border-border bg-inset md:block lg:w-72">
-      <Image src={src} alt={`Portrait of ${PROFILE.name}`} fill priority sizes="288px" className="object-cover" />
-    </div>
-  );
-}
 
 export default function Hero() {
   return (
     <section id="intro" aria-label="Introduction">
       <Frame hasCrosshairs={false}>
-        <div className="relative flex items-end justify-between gap-12 px-6 pb-14 pt-16 sm:px-10 sm:pt-24">
+        <div className="relative flex flex-col-reverse items-start justify-between gap-8 px-6 pb-14 pt-16 sm:px-10 sm:pt-24 md:flex-row md:items-end md:gap-12">
           <div>
             <h1 className="text-5xl font-semibold tracking-[-0.04em] text-fg sm:text-7xl">
               {PROFILE.name}
@@ -44,7 +35,8 @@ export default function Hero() {
               </a>
             </div>
           </div>
-          {PORTRAIT_SRC && <Portrait src={PORTRAIT_SRC} />}
+          {/* The section rule crops the figure from md up, so it cancels the bottom padding. */}
+          <Portrait className="w-28 shrink-0 md:-mb-14 md:w-56 lg:mr-6 lg:w-72" />
         </div>
       </Frame>
 

@@ -252,7 +252,7 @@ An Inset panel with a 12px radius and Hairline border, 32px padding (40px from `
 - **Signal accent:** `--color-signal` #ea580c for fills (status dot, illustration highlights) and `--color-signal-ink` #c2410c for text on white (AA). It is the only colour; it marks live or active things and nothing decorative. Focus blue stays focus-only.
 - **Column rails:** the page column carries hairline rails (`Frame` in `ui.tsx`, md+), with a 13px plus mark where each section rule meets a rail. The intro has a faint 48px grid fading out radially. The hero work cards sit flush in a divided three-column strip, not floating cards.
 - **Living illustrations:** on hover or keyboard focus, each work illustration runs once in the signal colour with a 90–120ms stagger (pipeline connectors fill, judge bars grow and the best row lights, checkout steps fill). Transitions only, disabled under reduced motion.
-- **Optional assets:** `public/static/images/portrait.(webp|jpg|png)` shows a square portrait beside the intro; `public/static/images/logo.(svg|png)` shows a 24px mark before the name in the header. Both are picked up at build time (`src/lib/assets.ts`) and render nothing when absent.
+- **Optional assets:** `public/static/images/logo.(svg|png)` shows a 24px mark before the name in the header. It is picked up at build time (`src/lib/assets.ts`) and renders nothing when absent.
 - **Company logos:** `OrgLogo` puts each employer's mark in a hairline tile (36px in Experience and case studies, 20px in the Earlier list and on the work cards). It reads `public/static/logos/<slug>.(svg|png|webp)`; the slugs are on each role in `experience.ts` and each case study in `work.ts`. If the file is missing, the tile shows the org's initial, so the layout stays the same either way.
 
 ## Dark scheme and page grid (supersedes the light palette above)
@@ -264,3 +264,7 @@ The site is now white on black. Tokens in `globals.css`: page #0a0a0a, inset #11
 ## Original palette (supersedes the neutral dark values above)
 
 The dark scheme uses the base colours from the first version of the site: cream `#fdf0d5` on warm black `#030101`, muted text `#a39b8a`, borders `#2a2520` / `#524e45`. The single accent is orange `#f97316`; orange text and links use `#fb923c` so they stay readable on black. The grid lines are faint cream and turn a soft orange around the cursor.
+
+## Intro portrait
+
+`Portrait.tsx` draws De Kai from the waist up in the same flat shapes as Dee, the logo mascot: cream face, dark textured hair (choppy fringe, faded temples, longer at the back), pale orange hoodie with signal-orange drawstrings. The hair is `--portrait-hair` rather than true black so it stays visible on the black page. From `md` up the figure is cropped by the intro's bottom rule; on phones it sits above the name at 112px. The eyes share Dee's blink and the head tilts on hover, both off under reduced motion.
